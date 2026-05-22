@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Store Owner",
+      "email": "admin@ecommerce.com",
+      "password": "$2a$10$eSMUTWOdyGCF528ByZvF7Oa2NUxU5wbQPEDINyf/u7fxhOSROTava",
+      "role": "admin",
+      "createdAt": "2026-05-22T14:52:51.799Z",
+      "updatedAt": "2026-05-22T14:52:51.799Z"
+    },
+    {
+      "id": 2,
+      "name": "Kishore R",
+      "email": "user@ecommerce.com",
+      "password": "$2a$10$eSMUTWOdyGCF528ByZvF7Oa2NUxU5wbQPEDINyf/u7fxhOSROTava",
+      "role": "user",
+      "createdAt": "2026-05-22T14:52:51.801Z",
+      "updatedAt": "2026-05-22T14:52:51.801Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "AeroSound Max",
+      "description": "Premium wireless over-ear headphones featuring Hybrid Active Noise Cancellation, high-fidelity custom acoustic drivers, and an astonishing 45-hour battery life with plush memory-foam ear cushions.",
+      "price": 299.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80",
+      "category": "Electronics",
+      "stock": 24,
+      "rating": 4.8,
+      "createdAt": "2026-05-22T14:52:51.706Z",
+      "updatedAt": "2026-05-22T14:52:51.707Z"
+    },
+    {
+      "id": 2,
+      "name": "QuantumView 34\"",
+      "description": "Immersive 34-inch curved ultrawide Mini-LED display running at 165Hz. Perfect for creators and gamers with 99% DCI-P3 color accuracy and ultra-low latency.",
+      "price": 899.99,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=600&q=80",
+      "category": "Electronics",
+      "stock": 12,
+      "rating": 4.9,
+      "createdAt": "2026-05-22T14:52:51.709Z",
+      "updatedAt": "2026-05-22T14:52:51.709Z"
+    },
+    {
+      "id": 3,
+      "name": "VoltCharge Pro",
+      "description": "Sleek 3-in-1 magnetic wireless charging stand constructed from aircraft-grade aluminum. Charges your phone, smartwatch, and earbuds simultaneously with fast-charging technology.",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1622445262465-2481c4574875?auto=format&fit=crop&w=600&q=80",
+      "category": "Electronics",
+      "stock": 45,
+      "rating": 4.6,
+      "createdAt": "2026-05-22T14:52:51.710Z",
+      "updatedAt": "2026-05-22T14:52:51.710Z"
+    },
+    {
+      "id": 4,
+      "name": "Zenith Knit Sweater",
+      "description": "Handcrafted crewneck sweater made from 100% sustainably sourced extrafine Merino Wool. Features an intricate knit texture and a modern tailored fit designed for all-season comfort.",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=80",
+      "category": "Apparel",
+      "stock": 30,
+      "rating": 4.7,
+      "createdAt": "2026-05-22T14:52:51.711Z",
+      "updatedAt": "2026-05-22T14:52:51.711Z"
+    },
+    {
+      "id": 5,
+      "name": "Nomad Technical Shell",
+      "description": "Three-layer laminated performance jacket. Fully windproof, waterproof with custom taped seams, and features smart heat-regulation underarm vents for modular comfort.",
+      "price": 240,
+      "image": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=600&q=80",
+      "category": "Apparel",
+      "stock": 18,
+      "rating": 4.8,
+      "createdAt": "2026-05-22T14:52:51.711Z",
+      "updatedAt": "2026-05-22T14:52:51.711Z"
+    },
+    {
+      "id": 6,
+      "name": "Horizon Chronograph",
+      "description": "Elegant mechanical watch powered by a premium Japanese automatic movement visible through a sapphire-crystal backing. Features a hand-stitched leather strap and a surgical stainless steel case.",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80",
+      "category": "Accessories",
+      "stock": 8,
+      "rating": 4.9,
+      "createdAt": "2026-05-22T14:52:51.712Z",
+      "updatedAt": "2026-05-22T14:52:51.712Z"
+    },
+    {
+      "id": 7,
+      "name": "Apex Leather Folio",
+      "description": "Minimalist full-grain Italian leather organizer designed to protect and store your 14-inch laptop, writing notebook, stylus, and essential tech cards in premium sleek styling.",
+      "price": 110,
+      "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=600&q=80",
+      "category": "Accessories",
+      "stock": 22,
+      "rating": 4.5,
+      "createdAt": "2026-05-22T14:52:51.713Z",
+      "updatedAt": "2026-05-22T14:52:51.713Z"
+    },
+    {
+      "id": 8,
+      "name": "Lumina Ambient Orb",
+      "description": "Sculptural touchless lamp casting custom ambient glowing visuals. Floating base uses smart magnetic levitation while reacting to voice and music with rich soothing gradient pulses.",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80",
+      "category": "Home Decor",
+      "stock": 15,
+      "rating": 4.7,
+      "createdAt": "2026-05-22T14:52:51.713Z",
+      "updatedAt": "2026-05-22T14:52:51.713Z"
+    },
+    {
+      "id": 9,
+      "name": "Terra Terrarium",
+      "description": "Self-sustaining geometric glass ecosystem containing selected premium low-maintenance mosses and sub-tropical plant life, housed in heavy-duty brass frames.",
+      "price": 95,
+      "image": "https://images.unsplash.com/photo-1446071103084-c257b5f70672?auto=format&fit=crop&w=600&q=80",
+      "category": "Home Decor",
+      "stock": 20,
+      "rating": 4.6,
+      "createdAt": "2026-05-22T14:52:51.714Z",
+      "updatedAt": "2026-05-22T14:52:51.714Z"
+    }
+  ],
+  "orders": [],
+  "orderItems": []
+}
